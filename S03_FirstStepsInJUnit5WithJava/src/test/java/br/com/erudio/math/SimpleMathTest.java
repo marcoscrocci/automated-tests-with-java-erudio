@@ -18,7 +18,7 @@ class SimpleMathTest {
     @BeforeAll
     static void setup() {
         System.out.println("Running @BeforeAll method!");
-    }
+    } 
     
     @AfterAll
     static void cleanup() {
